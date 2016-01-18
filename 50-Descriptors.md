@@ -28,6 +28,25 @@
 28. City lover
 29. Reader
 30. Free-spirited
-31. 
+31. Friendly
+32. Competitive
+33. Disney lover
+34. Dreamer
+35. Hygienic
+36. Non-traditional
+37. Different
+38. Non-religious
+39. Sweet
+40. Singer
+41. Performer
+42. Loud
+43. Old school
+44. Young
+45. Tough
+46. Pale
+47. Outgoing
+48. Nature lover
+49. Daring
+50. Exciting
 
 
